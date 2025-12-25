@@ -1,0 +1,79 @@
+#1
+first_num = 9
+second_num = 7
+my_str = "start"
+print(first_num, second_num, my_str)
+
+
+first_num = 5.2
+print(first_num, type(first_num))
+var = third_num = first_num + second_num
+print(third_num)
+
+
+first_num += 5
+second_num += first_num
+print(first_num, second_num)
+
+
+second_num = 10
+print(first_num, second_num)
+
+
+print(my_str)
+my_str *= 5
+print(my_str)
+
+#2
+path = "C:\\Users\\MainAdmin\\Desktop\\programs"
+print(f"1. Начальное значение переменной path: {path}")
+print(f"2. Вывод значения path: {path}")
+path += "\\game.exe"
+print(f"3. Добавлена строка '\\game.exe'")
+print(f"4. Измененное значение path (путь к файлу): {path}")
+path = "C:\\Users\\MainAdmin\\Desktop\\files"
+print(f"5. Значение path изменено на: {path}")
+path += "\\picture.png"
+print(f"6. Добавлена строка '\\picture.png'")
+print(f"7. Измененное значение path (путь к изображению): {path}")
+path = "C:\\Games\\city simulator"
+print(f"8. Значение path изменено на: {path}")
+path *= 2
+print(f"9. 'Ошибочный' путь (значение path умножено на 2): {path}")
+print("   Примечание: умножение строки на число повторяет ее содержимое, что не является стандартным способом обработки путей.")
+print(f"10. Error path: {path}")
+print("   Примечание: умножение строки на число повторяет ее содержимое, что не является стандартным способом обработки путей.")
+
+#3
+num_1 = 7
+num_2 = 10
+num_3 = 4
+summ = num_1 + num_2 + num_3
+print(f"Сумма всех целых чисел: {summ}")
+
+
+num_1 = 7.9
+num_2 = 21.3
+num_3 = float(num_3)
+summ = num_1 + num_2 + num_3 
+print(f"Сумма всех нецелых чисел: {summ}")
+
+
+num_1 = 130
+num_2 = 4
+num_3 = 2
+multiplying = num_1 * num_2 * num_3
+print(f"Умножение всех чисел: {multiplying}")
+division = (num_1 / num_2) / num_3 
+print(f"Деления: {division}")
+
+
+num_1 = 2
+num_2 = 3
+num_3 = 4
+degree = num_1 ** (num_2 ** num_3)
+print(f"Числа в степени: {degree}")
+
+
+math = ((43 + num_1) + (num_2 + 67) - (num_3 * 2)) // 2
+print(math)
